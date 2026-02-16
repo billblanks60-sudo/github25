@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/fedex.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This is the grand home page</title>
+</head>
+<body>
+    <p>Welcome to the Fedex App Home Page!</p>
+    <p>Explore our services and track your shipments with ease.</p>
+     <a href="{% url 'about' %}">about us</a>
+    <img src="{% static 'images/mango.jpg' %}" alt="About Us Image">
+    <img src="{% static 'images/moganhaw.jpg' %}" alt="Moganhaw Image">
+
+</body>
+</html>
